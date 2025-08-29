@@ -1,24 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+// App.js
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+
+// Components
+import Home from "./Component/Homepage/Home";
+import SHOP from "./Component/Contact.js/Contact";
+import Owl from "./Component/Contact.js/Owl";
+import Rentals from "./Component/Customcard/Customcard";
+import DetailsPage from "./Component/DetailsPage/DetailsPage";
+import BookedPage from "./Component/BookedPage/BookedPage"; // ✅ create this page
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        {/* Default route */}
+        <Route path="/" element={<Home />} />
+
+        {/* Other pages */}
+        <Route path="/contact" element={<SHOP />} />
+        <Route path="/owl" element={<Owl />} />
+        <Route path="/customcard" element={<Rentals />} />
+
+        {/* Details + Booked */}
+        <Route path="/DetailsPage/:id" element={<DetailsPage />} /> {/* ✅ for product details */}
+        <Route path="/booked" element={<BookedPage />} /> {/* ✅ for booked list */}
+      </Routes>
+    </Router>
   );
 }
 
