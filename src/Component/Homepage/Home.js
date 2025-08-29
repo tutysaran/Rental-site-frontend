@@ -275,14 +275,14 @@ function Home() {
 
 {/* Background Image Section */}
 <div
-  className="vijay2"
+  className="vijay2.png"
   style={{
     flex: 1,
     width: "100%",
     height: "720px", // default desktop height
     borderRadius: "12px",
     boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
-    backgroundImage: `url("/img/vijay2.jpg")`,
+    backgroundImage: `url("vijay2.jpg")`,
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",
