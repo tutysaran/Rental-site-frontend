@@ -7,8 +7,8 @@ function Home() {
   const [animateKey, setAnimateKey] = useState(0); // 🔄 reset text animation
 
   // --- CAR & BIKE SLIDES ---
-  const carImages = ["img/car3.jpg", "img/car8.jpg", "img/car10.jpg", "img/car12.png"];
-  const bikeImages = ["img/bike5.jpg", "img/bike8.jpg", "img/bike9.jpg", "img/bike12.jpg"];
+  const carImages = ["car3.jpg", "car8.jpg", "car10.jpg", "car12.png"];
+  const bikeImages = ["bike5.jpg", "bike8.jpg", "bike9.jpg", "bike12.jpg"];
 
   const [carIndex, setCarIndex] = useState(0);
   const [bikeIndex, setBikeIndex] = useState(0);
@@ -35,7 +35,7 @@ function Home() {
     { label: "𝔹𝕆𝕆𝕂𝔼𝔻", href: "/booked" },
   ];
 
-  const heroBg = "/img/car1.jpg";
+  const heroBg = "car1.jpg";
 
   // 🎬 Handle "Touch Me" click
   const handleTouchMe = (e) => {
@@ -269,7 +269,7 @@ function Home() {
     loop
     style={{ width: "100%", height: "100%", objectFit: "cover" }}
   >
-    <source src="img/logo.mp4" type="video/mp4" />
+    <source src="logo.mp4" type="video/mp4" />
   </video>
 </div>
 
